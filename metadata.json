@@ -1,0 +1,6 @@
+{
+  "name": "AgroSustain AI",
+  "description": "An AI-powered application to help farmers diagnose crop diseases. This tool, part of the Zero Hunger initiative, allows users to upload an image of a plant leaf and receive an instant analysis of potential diseases, causes, and treatment options.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
